@@ -1,7 +1,7 @@
 {
   "name": "@civ-clone/base-diplomacy-interaction-contact",
   "version": "0.1.2",
-  "description": "The Contact interaction: two players have met, through their units or without any. And the Sighting interaction: one has learned of the other without meeting.",
+  "description": "The Contact interaction: two players have met, through their units or without any. And the Sighting interaction: one has learned of the other without meeting. And the rules that keep a Sighting for each city a player has seen.",
   "repository": "git@github.com:civ-clone/base-diplomacy-interaction-contact.git",
   "keywords": [
     "typescript",
@@ -25,6 +25,8 @@
     "ts:compile": "tsc --build tsconfig.json"
   },
   "devDependencies": {
+    "@civ-clone/core-terrain": "^0.1.0",
+    "@civ-clone/simple-world-generator": "^0.1.0",
     "@types/chai": "^4.0.0",
     "@types/mocha": "^10.0.0",
     "@types/node": "^16.0.0",
@@ -35,10 +37,14 @@
     "typescript": "^4.0.0"
   },
   "dependencies": {
+    "@civ-clone/base-civilization-barbarian": "^0.1.0",
+    "@civ-clone/core-city": "^0.1.19",
     "@civ-clone/core-diplomacy": "^0.1.9",
     "@civ-clone/core-player": "^0.1.0",
+    "@civ-clone/core-player-world": "^0.1.14",
     "@civ-clone/core-rule": "^0.1.0",
     "@civ-clone/core-turn-based-game": "^0.1.0",
-    "@civ-clone/core-unit": "^0.1.0"
+    "@civ-clone/core-unit": "^0.1.0",
+    "@civ-clone/core-world": "^0.1.0"
   }
 }
