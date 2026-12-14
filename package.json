@@ -1,6 +1,6 @@
 {
   "name": "@civ-clone/base-diplomacy-interaction-contact",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "The Contact interaction: two players have met, through their units or without any. And the Sighting interaction: one has learned of the other without meeting.",
   "repository": "git@github.com:civ-clone/base-diplomacy-interaction-contact.git",
   "keywords": [
